@@ -2,8 +2,8 @@
   <Folder Name="/Itens de Solução/">
     <File Path="README.md" />
   </Folder>
-  <Project Path="../Modularidade.Contratos/Modularidade.Contratos.csproj" />
-  <Project Path="../Modularidade.Departamentos/Modularidade.Departamentos.csproj" />
-  <Project Path="../Modularidade.Instituicoes/Modularidade.Instituicoes.csproj" />
+  <Project Path="Modularidade.Contratos/Modularidade.Contratos.csproj" />
   <Project Path="Modularidade.csproj" />
+  <Project Path="Modularidade.Departamentos/Modularidade.Departamentos.csproj" />
+  <Project Path="Modularidade.Instituicoes/Modularidade.Instituicoes.csproj" />
 </Solution>

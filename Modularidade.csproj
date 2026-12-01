@@ -1,15 +1,16 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-    <Nullable>enable</Nullable>
-    <ImplicitUsings>enable</ImplicitUsings>
+	 <TargetFramework>net10.0</TargetFramework>
+	 <Nullable>enable</Nullable>
+	 <ImplicitUsings>enable</ImplicitUsings>
+	 <DefaultItemExcludes>$(DefaultItemExcludes);Modularidade.Contratos\**;Modularidade.Departamentos\**;Modularidade.Instituicoes\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Modularidade.Contratos\Modularidade.Contratos.csproj" />
-    <ProjectReference Include="..\Modularidade.Departamentos\Modularidade.Departamentos.csproj" />
-    <ProjectReference Include="..\Modularidade.Instituicoes\Modularidade.Instituicoes.csproj" />
+     <ProjectReference Include="Modularidade.Contratos\Modularidade.Contratos.csproj" />
+     <ProjectReference Include="Modularidade.Departamentos\Modularidade.Departamentos.csproj" />
+     <ProjectReference Include="Modularidade.Instituicoes\Modularidade.Instituicoes.csproj" />
   </ItemGroup>
 
 </Project>
