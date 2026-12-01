@@ -67,7 +67,7 @@ Executando pelo Visual Studio
 
 Clone este repositório:
 
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/EmanuelPaulo/ArquiteturaDeSoftware-Modularidade.git
 
 
 Abra o arquivo da solução Modularidade.sln no Visual Studio.
@@ -78,8 +78,8 @@ Pressione F5 (ou clique no botão https) para compilar e abrir a aplicação no 
 
 Executando pelo Terminal (.NET CLI)
 
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-cd SEU-REPOSITORIO/Modularidade
+git clone https://github.com/EmanuelPaulo/ArquiteturaDeSoftware-Modularidade.git
+cd ArquiteturaDeSoftware-Modularidade/Modularidade
 dotnet run
 
 
